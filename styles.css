@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f6f8;
+}
+
+#kic-search-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+#kic-search-input {
+  width: 100%;
+  padding: 14px 18px;
+  font-size: 18px;
+  border: 1px solid #d5d8df;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.25s;
+}
+
+#kic-search-input:focus {
+  border-color: #30bced;
+  box-shadow: 0 0 0 4px rgba(48, 188, 237, 0.2);
+}
+
+#kic-search-results {
+  margin-top: 40px;
+}
+
+#kic-search-results h3 {
+  font-size: 18px;
+  margin: 30px 0 15px;
+  color: #05204a;
+}
+
+#kic-results-pages,
+#kic-results-datasets {
+  list-style: none;
+  padding: 0;
+}
+
+.kic-result-item {
+  padding: 14px 16px;
+  border: 1px solid #eef0f4;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  background: white;
+  transition: 0.15s;
+}
+
+.kic-result-item:hover {
+  background: #f7faff;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  cursor: pointer;
+}
+
+.kic-result-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: #05204a;
+}
+
+.kic-result-snippet {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #606c80;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vyhledávání – DATAZÁPAD</title>
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Lunr.js (fulltext index) -->
+  <script src="https://cdn.jsdelivr.net/npm/lunr/lunr.min.js"></script>
+
+</head>
+<body>
+
+  <div id="kic-search-page">
+
+    <div id="kic-search-box">
+      <input 
+        id="kic-search-input" 
+        type="text" 
+        placeholder="Hledat na portálu…" 
+        autocomplete="off"
+      />
+    </div>
+
+    <div id="kic-search-results">
+
+      <h3>Stránky</h3>
+      <ul id="kic-results-pages"></ul>
+
+      <h3>Data / Datasety</h3>
+      <ul id="kic-results-datasets"></ul>
+    </div>
+
+  </div>
+
+  <script src="search.js"></script>
+
+</body>
+</html>
